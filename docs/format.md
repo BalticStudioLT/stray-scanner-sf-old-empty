@@ -66,3 +66,7 @@ The `imu.csv` file contains timestamps, linear acceleration readings and angular
 | alpha\_y | Rotation in rad/s around the y-axis |
 | alpha\_z | Rotation in rad/s around the z-axis |
 
+
+## Planned additions (SplatForge capture spec)
+
+`docs/SPLATFORGE_CAPTURE_SPEC.md` lists files and columns to be added for SplatForge: `tracking_state`, `tracking_reason` and `mapping_status` columns in `odometry.csv`, a new `exposure.csv`, a new `frame_quality.csv`, an optional `depth_smoothed/`, and, in 4D rig mode, `wallclock_start.json` and `rig.json`. Until they are implemented, readers must treat them as optional.
